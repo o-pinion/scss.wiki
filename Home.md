@@ -1,6 +1,6 @@
 ## What's inside
 
-## [mixins.scss]()
+## [mixins.scss](https://github.com/rbalet/scss-opinionated/wiki/mixins.scss)
 ### [browser.scss]()
 ### [grid.scss]()
 ### [neumorphism.scss]()
