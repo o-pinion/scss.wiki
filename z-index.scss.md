@@ -1,0 +1,9 @@
+## Variables
+```css
+:root {
+  --z-index-highest: 1000;
+  --z-index-higher: 100;
+  --z-index-high: 10;
+  --z-index-normal: 1;
+}
+```
