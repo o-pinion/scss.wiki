@@ -28,10 +28,10 @@ p {
 ## Size
 ```scss
  $sm: 576px !default;
-  $md: 768px !default;
-  $lg: 992px !default;
-  $xl: 1200px !default;
-  $xxl: 1500px !default;
+ $md: 768px !default;
+ $lg: 992px !default;
+ $xl: 1200px !default;
+ $xxl: 1500px !default;
 
   @mixin sm {
     @media (max-width: #{$md - 1px}) {
