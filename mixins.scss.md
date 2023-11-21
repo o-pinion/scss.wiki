@@ -1,3 +1,4 @@
+## Includes
 ```scss
 @forward './mixins/browser';
 @forward './mixins/grid';
@@ -6,7 +7,7 @@
 @forward './mixins/shadow';
 ```
 
-## Include
+## Links
 ### [browser.scss](https://github.com/rbalet/scss-opinionated/wiki/browser.scss)
 ### [grid.scss](https://github.com/rbalet/scss-opinionated/wiki/grid.scss)
 ### [neumorphism.scss](https://github.com/rbalet/scss-opinionated/wiki/neumorphism.scss)
