@@ -1,4 +1,4 @@
-## What's inside
+# What's inside
 
 ## [mixins.scss](https://github.com/rbalet/scss-opinionated/wiki/mixins.scss)
 ### [browser.scss]()
