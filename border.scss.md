@@ -1,5 +1,5 @@
 ## Variables
-```
+```css
 :root {
   --border-smallest: 4px;
   --border-smaller: 8px;
