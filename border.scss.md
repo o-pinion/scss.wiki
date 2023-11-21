@@ -1,0 +1,12 @@
+## Variables
+```
+:root {
+  --border-smallest: 4px;
+  --border-smaller: 8px;
+  --border-small: 10px;
+  --border: 16px;
+  --border-big: 20px;
+  --border-rounded: 50px;
+  --border-circle: 100%;
+}
+```
