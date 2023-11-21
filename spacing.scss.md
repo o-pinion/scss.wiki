@@ -1,5 +1,6 @@
 Taken from the [UI cheat sheet: Spacing friendships article](https://uxdesign.cc/ui-cheat-sheet-spacing-friendships-e37a6fccc407) 
 
+## Variables
 ```scss
 :root {
   --space-smallest: 4px; /* BBFE */
