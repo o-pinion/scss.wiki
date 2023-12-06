@@ -1,3 +1,5 @@
+This is an exhaustive list of mixins and utilities that can be found in this library
+
 ## [mixins.scss](https://github.com/rbalet/scss-opinionated/wiki/mixins.scss)
 ### [browser.scss](https://github.com/rbalet/scss-opinionated/wiki/browser.scss)
 ### [grid.scss](https://github.com/rbalet/scss-opinionated/wiki/grid.scss)
