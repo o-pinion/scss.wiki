@@ -1,7 +1,7 @@
 ## Variables
 partially taken from the [Material design][https://m3.material.io/styles/shape/shape-scale-tokens#59b6f73a-6ef2-45a6-ab48-611d07635661]
 
-```css
+```scss
 :root {
   --border-smallest: 4px; // Extra small : Menu, Snackbars, Text fields
   --border-smaller: 8px; // Small : Chips, Rich tooltip
