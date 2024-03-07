@@ -6,6 +6,7 @@
   --border-small: 10px;
   --border: 16px;
   --border-big: 20px;
+  --border-bigger: 30px;
   --border-rounded: 50px;
   --border-circle: 100%;
 }
