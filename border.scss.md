@@ -1,5 +1,5 @@
 ## Variables
-partially taken from the [Material design][https://m3.material.io/styles/shape/shape-scale-tokens#59b6f73a-6ef2-45a6-ab48-611d07635661]
+partially taken from the [Material design](https://m3.material.io/styles/shape/shape-scale-tokens#59b6f73a-6ef2-45a6-ab48-611d07635661)
 
 ```scss
 :root {
