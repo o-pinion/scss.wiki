@@ -8,7 +8,7 @@ This is an exhaustive list of mixins and utilities that can be found in this lib
 ### - [shadow.scss](https://github.com/rbalet/scss-opinionated/wiki/shadow.scss)
 ----
 ## [utilities.scss](https://github.com/rbalet/scss-opinionated/wiki/utilities.scss)
-### - [border.scss](https://github.com/rbalet/scss-opinionated/wiki/border.scss)
+### - [radius.scss](https://github.com/rbalet/scss-opinionated/wiki/radius.scss)
 ### - [spacing.scss](https://github.com/rbalet/scss-opinionated/wiki/spacing.scss)
 ### - [width.scss](https://github.com/rbalet/scss-opinionated/wiki/width.scss)
 ### - [z-index.scss](https://github.com/rbalet/scss-opinionated/wiki/z-index.scss)
